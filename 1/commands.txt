@@ -1,0 +1,49 @@
+===
+ps [options]
+show information about all processes with the same effective user id as user
+ps -u 
+shows all users and processes
+===
+shred [option][file]
+messes with files with anti-goverment rhetoric making them real hard to recover
+shred -u pochemu_lenin_grib.txt
+deletes the file right away
+===
+wc [option][file]
+display file line, word, byte size
+wc -w riba.txt
+only display word size
+===
+wget [options][URL]
+allows http, https, ftp protocols for downloading files from WWW
+wget https://github.com/ribus2005/robofish/blob/main/readme.txt
+===
+less [file]
+like cat but allows scrolling
+less riba.txt
+===
+find [dir] [option] -name [file]
+searches directory for designated file
+find . -maxdepth 4 -name riba.txt
+searches for riba.txt but only with max depth of 4
+===
+ln [file] [linkname]
+creates a link for a file in the current directory
+ln /seconddrive/uselessfolder/whydidIevenmakethatfolder/longassfilenamefornoreason.youlikejazz fish
+===
+history
+shows all used commands 
+history -c
+clear command history
+===
+w [option] [user]
+display users online or only about one user if stated
+w -V 
+shows version info aswell
+===
+free [option]
+show ram and swap usage
+free -k
+display the amount of memory used in kibibytes(very useful if you have a few terrabytes of ram and need to communicate it to your indian friend)
+
+
