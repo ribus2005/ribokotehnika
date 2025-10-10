@@ -1,0 +1,3 @@
+FullNameMessage name
+---
+std_msgs/String full_name

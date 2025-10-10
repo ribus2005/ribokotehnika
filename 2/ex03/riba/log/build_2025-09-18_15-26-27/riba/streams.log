@@ -1,0 +1,25 @@
+[0.366s] Invoking command in '/home/riba/ros2_ws/src/riba': PYTHONPATH=/home/riba/ros2_ws/src/riba/build/riba/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/riba build --build-base /home/riba/ros2_ws/src/riba/build/riba/build install --record /home/riba/ros2_ws/src/riba/build/riba/install.log --single-version-externally-managed install_data
+[0.500s] running egg_info
+[0.500s] writing build/riba/riba.egg-info/PKG-INFO
+[0.500s] writing dependency_links to build/riba/riba.egg-info/dependency_links.txt
+[0.501s] writing entry points to build/riba/riba.egg-info/entry_points.txt
+[0.501s] writing requirements to build/riba/riba.egg-info/requires.txt
+[0.501s] writing top-level names to build/riba/riba.egg-info/top_level.txt
+[0.502s] reading manifest file 'build/riba/riba.egg-info/SOURCES.txt'
+[0.502s] adding license file 'LICENSE'
+[0.502s] writing manifest file 'build/riba/riba.egg-info/SOURCES.txt'
+[0.502s] running build
+[0.502s] running build_py
+[0.502s] copying riba/my_node.py -> /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba
+[0.502s] running install
+[0.502s] running install_lib
+[0.503s] copying /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba/my_node.py -> /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba
+[0.503s] byte-compiling /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba/my_node.py to my_node.cpython-310.pyc
+[0.503s] running install_data
+[0.503s] running install_egg_info
+[0.505s] removing '/home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba-0.0.0-py3.10.egg-info' (and everything under it)
+[0.505s] Copying build/riba/riba.egg-info to /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba-0.0.0-py3.10.egg-info
+[0.505s] running install_scripts
+[0.518s] Installing my_node script to /home/riba/ros2_ws/src/riba/install/riba/lib/riba
+[0.518s] writing list of installed files to '/home/riba/ros2_ws/src/riba/build/riba/install.log'
+[0.535s] Invoked command in '/home/riba/ros2_ws/src/riba' returned '0': PYTHONPATH=/home/riba/ros2_ws/src/riba/build/riba/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/riba build --build-base /home/riba/ros2_ws/src/riba/build/riba/build install --record /home/riba/ros2_ws/src/riba/build/riba/install.log --single-version-externally-managed install_data

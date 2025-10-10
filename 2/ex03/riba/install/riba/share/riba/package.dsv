@@ -1,0 +1,3 @@
+source;share/riba/hook/pythonpath.ps1
+source;share/riba/hook/pythonpath.dsv
+source;share/riba/hook/pythonpath.sh

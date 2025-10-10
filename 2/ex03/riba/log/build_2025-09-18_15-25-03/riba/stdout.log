@@ -1,0 +1,38 @@
+running egg_info
+creating build/riba/riba.egg-info
+writing build/riba/riba.egg-info/PKG-INFO
+writing dependency_links to build/riba/riba.egg-info/dependency_links.txt
+writing entry points to build/riba/riba.egg-info/entry_points.txt
+writing requirements to build/riba/riba.egg-info/requires.txt
+writing top-level names to build/riba/riba.egg-info/top_level.txt
+writing manifest file 'build/riba/riba.egg-info/SOURCES.txt'
+reading manifest file 'build/riba/riba.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'build/riba/riba.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/riba/ros2_ws/src/riba/build/riba/build
+creating /home/riba/ros2_ws/src/riba/build/riba/build/lib
+creating /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba
+copying riba/__init__.py -> /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba
+copying riba/my_node.py -> /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba
+running install
+running install_lib
+creating /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba
+copying /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba/__init__.py -> /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba
+copying /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba/my_node.py -> /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba
+byte-compiling /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba/my_node.py to my_node.cpython-310.pyc
+running install_data
+creating /home/riba/ros2_ws/src/riba/install/riba/share
+creating /home/riba/ros2_ws/src/riba/install/riba/share/ament_index
+creating /home/riba/ros2_ws/src/riba/install/riba/share/ament_index/resource_index
+creating /home/riba/ros2_ws/src/riba/install/riba/share/ament_index/resource_index/packages
+copying resource/riba -> /home/riba/ros2_ws/src/riba/install/riba/share/ament_index/resource_index/packages
+creating /home/riba/ros2_ws/src/riba/install/riba/share/riba
+copying package.xml -> /home/riba/ros2_ws/src/riba/install/riba/share/riba
+running install_egg_info
+Copying build/riba/riba.egg-info to /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba-0.0.0-py3.10.egg-info
+running install_scripts
+Installing my_node script to /home/riba/ros2_ws/src/riba/install/riba/lib/riba
+writing list of installed files to '/home/riba/ros2_ws/src/riba/build/riba/install.log'

@@ -1,0 +1,50 @@
+[0.000000] (-) TimerEvent: {}
+[0.000388] (riba) JobQueued: {'identifier': 'riba', 'dependencies': OrderedDict()}
+[0.000515] (riba) JobStarted: {'identifier': 'riba'}
+[0.099958] (-) TimerEvent: {}
+[0.200326] (-) TimerEvent: {}
+[0.300703] (-) TimerEvent: {}
+[0.355320] (riba) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', 'build/riba', 'build', '--build-base', '/home/riba/ros2_ws/src/riba/build/riba/build', 'install', '--record', '/home/riba/ros2_ws/src/riba/build/riba/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/riba/ros2_ws/src/riba', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'riba', 'LC_TIME': 'ru_RU.UTF-8', 'SSH_AGENT_PID': '18462', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/riba/ros2_ws/install/turtlesim/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/riba', 'OLDPWD': '/home/riba/ros2_ws', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ru_RU.UTF-8', 'SYSTEMD_EXEC_PID': '2172', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/riba/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'riba', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'riba', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '1', 'PATH': '/opt/ros/humble/bin:/home/riba/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/riba-Atlas-M15-I3W300:@/tmp/.ICE-unix/1103,unix/riba-Atlas-M15-I3W300:/tmp/.ICE-unix/1103', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ru_RU.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/ad90b247_bfc7_4dcf_a85a_2468a22023bf', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8~', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ru_RU.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.YX00C3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.99', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/tmp/ssh-XXXXXXAO3eJZ/agent.18461', 'ROS_DOMAIN_ID': '42', 'AMENT_PREFIX_PATH': '/home/riba/ros2_ws/install/riba:/home/riba/ros2_ws/install/turtlesim:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'ru_RU.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ru_RU.UTF-8', 'LC_IDENTIFICATION': 'ru_RU.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/riba/ros2_ws/src/riba/build/riba', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/home/riba/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/riba/ros2_ws/src/riba/build/riba/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages:/home/riba/ros2_ws/install/riba/lib/python3.10/site-packages:/home/riba/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ru_RU.UTF-8', 'LC_PAPER': 'ru_RU.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/riba/ros2_ws/install/turtlesim'}, 'shell': False}
+[0.400889] (-) TimerEvent: {}
+[0.489820] (riba) StdoutLine: {'line': b'running egg_info\n'}
+[0.490070] (riba) StdoutLine: {'line': b'creating build/riba/riba.egg-info\n'}
+[0.490266] (riba) StdoutLine: {'line': b'writing build/riba/riba.egg-info/PKG-INFO\n'}
+[0.490313] (riba) StdoutLine: {'line': b'writing dependency_links to build/riba/riba.egg-info/dependency_links.txt\n'}
+[0.490374] (riba) StdoutLine: {'line': b'writing entry points to build/riba/riba.egg-info/entry_points.txt\n'}
+[0.490408] (riba) StdoutLine: {'line': b'writing requirements to build/riba/riba.egg-info/requires.txt\n'}
+[0.490467] (riba) StdoutLine: {'line': b'writing top-level names to build/riba/riba.egg-info/top_level.txt\n'}
+[0.490494] (riba) StdoutLine: {'line': b"writing manifest file 'build/riba/riba.egg-info/SOURCES.txt'\n"}
+[0.491464] (riba) StdoutLine: {'line': b"reading manifest file 'build/riba/riba.egg-info/SOURCES.txt'\n"}
+[0.491544] (riba) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[0.491811] (riba) StdoutLine: {'line': b"writing manifest file 'build/riba/riba.egg-info/SOURCES.txt'\n"}
+[0.491863] (riba) StdoutLine: {'line': b'running build\n'}
+[0.491904] (riba) StdoutLine: {'line': b'running build_py\n'}
+[0.491951] (riba) StdoutLine: {'line': b'creating /home/riba/ros2_ws/src/riba/build/riba/build\n'}
+[0.491991] (riba) StdoutLine: {'line': b'creating /home/riba/ros2_ws/src/riba/build/riba/build/lib\n'}
+[0.492032] (riba) StdoutLine: {'line': b'creating /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba\n'}
+[0.492073] (riba) StdoutLine: {'line': b'copying riba/__init__.py -> /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba\n'}
+[0.492116] (riba) StdoutLine: {'line': b'copying riba/my_node.py -> /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba\n'}
+[0.492154] (riba) StdoutLine: {'line': b'running install\n'}
+[0.492342] (riba) StdoutLine: {'line': b'running install_lib\n'}
+[0.492801] (riba) StdoutLine: {'line': b'creating /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba\n'}
+[0.492843] (riba) StdoutLine: {'line': b'copying /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba/__init__.py -> /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba\n'}
+[0.492870] (riba) StdoutLine: {'line': b'copying /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba/my_node.py -> /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba\n'}
+[0.493086] (riba) StdoutLine: {'line': b'byte-compiling /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba/__init__.py to __init__.cpython-310.pyc\n'}
+[0.493202] (riba) StdoutLine: {'line': b'byte-compiling /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba/my_node.py to my_node.cpython-310.pyc\n'}
+[0.493305] (riba) StdoutLine: {'line': b'running install_data\n'}
+[0.493356] (riba) StdoutLine: {'line': b'creating /home/riba/ros2_ws/src/riba/install/riba/share\n'}
+[0.493397] (riba) StdoutLine: {'line': b'creating /home/riba/ros2_ws/src/riba/install/riba/share/ament_index\n'}
+[0.493461] (riba) StdoutLine: {'line': b'creating /home/riba/ros2_ws/src/riba/install/riba/share/ament_index/resource_index\n'}
+[0.493501] (riba) StdoutLine: {'line': b'creating /home/riba/ros2_ws/src/riba/install/riba/share/ament_index/resource_index/packages\n'}
+[0.493528] (riba) StdoutLine: {'line': b'copying resource/riba -> /home/riba/ros2_ws/src/riba/install/riba/share/ament_index/resource_index/packages\n'}
+[0.493554] (riba) StdoutLine: {'line': b'creating /home/riba/ros2_ws/src/riba/install/riba/share/riba\n'}
+[0.493595] (riba) StdoutLine: {'line': b'copying package.xml -> /home/riba/ros2_ws/src/riba/install/riba/share/riba\n'}
+[0.493636] (riba) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.494667] (riba) StdoutLine: {'line': b'Copying build/riba/riba.egg-info to /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba-0.0.0-py3.10.egg-info\n'}
+[0.495027] (riba) StdoutLine: {'line': b'running install_scripts\n'}
+[0.500974] (-) TimerEvent: {}
+[0.507898] (riba) StdoutLine: {'line': b'Installing my_node script to /home/riba/ros2_ws/src/riba/install/riba/lib/riba\n'}
+[0.508105] (riba) StdoutLine: {'line': b"writing list of installed files to '/home/riba/ros2_ws/src/riba/build/riba/install.log'\n"}
+[0.523060] (riba) CommandEnded: {'returncode': 0}
+[0.528778] (riba) JobEnded: {'identifier': 'riba', 'rc': 0}
+[0.529463] (-) EventReactorShutdown: {}

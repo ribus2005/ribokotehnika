@@ -1,0 +1,40 @@
+[0.356s] Invoking command in '/home/riba/ros2_ws/src/riba': PYTHONPATH=/home/riba/ros2_ws/src/riba/build/riba/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/riba build --build-base /home/riba/ros2_ws/src/riba/build/riba/build install --record /home/riba/ros2_ws/src/riba/build/riba/install.log --single-version-externally-managed install_data
+[0.489s] running egg_info
+[0.490s] creating build/riba/riba.egg-info
+[0.490s] writing build/riba/riba.egg-info/PKG-INFO
+[0.490s] writing dependency_links to build/riba/riba.egg-info/dependency_links.txt
+[0.490s] writing entry points to build/riba/riba.egg-info/entry_points.txt
+[0.490s] writing requirements to build/riba/riba.egg-info/requires.txt
+[0.490s] writing top-level names to build/riba/riba.egg-info/top_level.txt
+[0.490s] writing manifest file 'build/riba/riba.egg-info/SOURCES.txt'
+[0.491s] reading manifest file 'build/riba/riba.egg-info/SOURCES.txt'
+[0.491s] adding license file 'LICENSE'
+[0.491s] writing manifest file 'build/riba/riba.egg-info/SOURCES.txt'
+[0.491s] running build
+[0.491s] running build_py
+[0.491s] creating /home/riba/ros2_ws/src/riba/build/riba/build
+[0.491s] creating /home/riba/ros2_ws/src/riba/build/riba/build/lib
+[0.492s] creating /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba
+[0.492s] copying riba/__init__.py -> /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba
+[0.492s] copying riba/my_node.py -> /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba
+[0.492s] running install
+[0.492s] running install_lib
+[0.492s] creating /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba
+[0.492s] copying /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba/__init__.py -> /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba
+[0.492s] copying /home/riba/ros2_ws/src/riba/build/riba/build/lib/riba/my_node.py -> /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba
+[0.493s] byte-compiling /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba/__init__.py to __init__.cpython-310.pyc
+[0.493s] byte-compiling /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba/my_node.py to my_node.cpython-310.pyc
+[0.493s] running install_data
+[0.493s] creating /home/riba/ros2_ws/src/riba/install/riba/share
+[0.493s] creating /home/riba/ros2_ws/src/riba/install/riba/share/ament_index
+[0.493s] creating /home/riba/ros2_ws/src/riba/install/riba/share/ament_index/resource_index
+[0.493s] creating /home/riba/ros2_ws/src/riba/install/riba/share/ament_index/resource_index/packages
+[0.493s] copying resource/riba -> /home/riba/ros2_ws/src/riba/install/riba/share/ament_index/resource_index/packages
+[0.493s] creating /home/riba/ros2_ws/src/riba/install/riba/share/riba
+[0.493s] copying package.xml -> /home/riba/ros2_ws/src/riba/install/riba/share/riba
+[0.493s] running install_egg_info
+[0.494s] Copying build/riba/riba.egg-info to /home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages/riba-0.0.0-py3.10.egg-info
+[0.495s] running install_scripts
+[0.507s] Installing my_node script to /home/riba/ros2_ws/src/riba/install/riba/lib/riba
+[0.508s] writing list of installed files to '/home/riba/ros2_ws/src/riba/build/riba/install.log'
+[0.523s] Invoked command in '/home/riba/ros2_ws/src/riba' returned '0': PYTHONPATH=/home/riba/ros2_ws/src/riba/build/riba/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/riba/ros2_ws/src/riba/install/riba/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/riba build --build-base /home/riba/ros2_ws/src/riba/build/riba/build install --record /home/riba/ros2_ws/src/riba/build/riba/install.log --single-version-externally-managed install_data
