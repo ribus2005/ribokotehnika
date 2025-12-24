@@ -1,5 +1,5 @@
 import sys
-from math import sin, cos, atan2, pi, sqrt
+from math import atan2, pi, sqrt
 from time import sleep 
 
 import rclpy
