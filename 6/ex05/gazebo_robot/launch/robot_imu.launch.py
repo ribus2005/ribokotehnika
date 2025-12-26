@@ -1,0 +1,91 @@
+from launch import LaunchDescription
+from launch.actions import DeclareLaunchArgument
+from launch.conditions import IfCondition, UnlessCondition
+from launch.substitutions import Command, LaunchConfiguration
+from launch_ros.actions import Node
+from launch_ros.substitutions import FindPackageShare
+import os
+
+from ament_index_python.packages import get_package_share_directory
+from launch_ros.parameter_descriptions import ParameterValue
+from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription
+from launch.launch_description_sources import PythonLaunchDescriptionSource
+from launch.substitutions import Command, LaunchConfiguration, PathJoinSubstitution
+from launch.actions import TimerAction
+
+def generate_launch_description():
+    pkg_share = FindPackageShare(package='gazebo_robot').find('gazebo_robot')
+    default_model_path = os.path.join(pkg_share, 'urdf', 'robot.urdf.xacro')
+    default_rviz_config_path = os.path.join(pkg_share, 'rviz', 'config.rviz')
+    pkg_ros_gz_sim = get_package_share_directory('ros_gz_sim')
+
+    robot_state_publisher_node = Node(
+    package='robot_state_publisher',
+    executable='robot_state_publisher',
+    name='robot_state_publisher',
+    parameters=[{
+        'robot_description': ParameterValue(
+            Command(['xacro ', default_model_path]),
+            value_type=str
+        )
+    }]
+    )
+    joint_state_publisher_node = Node(
+        package='joint_state_publisher',
+        executable='joint_state_publisher',
+        name='joint_state_publisher',
+        parameters=[{'robot_description': Command(['xacro ', default_model_path])}],
+        condition=UnlessCondition(LaunchConfiguration('gui'))
+    )
+    rviz_node = Node(
+        package='rviz2',
+        executable='rviz2',
+        name='rviz2',
+        output='screen',
+        arguments=['-d', LaunchConfiguration('rvizconfig')],
+    )
+    gz_sim = IncludeLaunchDescription(
+        PythonLaunchDescriptionSource(
+            os.path.join(pkg_ros_gz_sim, 'launch', 'gz_sim.launch.py')),
+        launch_arguments={'gz_args': "-r gpu_lidar_sensor.sdf"}.items(),
+    )
+    create = Node(
+        package='ros_gz_sim',
+        executable='create',
+        arguments=['-name', 'robot',
+                   '-topic', 'robot_description',
+                   '-x', '-4.15',
+                   '-y', '0.0',
+                   '-z', '0.5',
+                   '-world', 'gpu_lidar_sensor'
+                ],
+        output='screen',
+    )
+    gazu_bridge = Node(
+        package='ros_gz_bridge',
+        executable='parameter_bridge',
+        parameters=[{
+            'config_file': os.path.join(pkg_share, 'config', 'imu_bridge.yaml'),
+            'qos_overrides./tf_static.publisher.durability': 'transient_local',
+        }],
+        output='screen'
+    )
+    gonshik = Node(
+        package='gazebo_robot',
+        executable='circle_movement.py'
+    )
+
+    return LaunchDescription([
+        DeclareLaunchArgument(name='gui', default_value='True', description='Flag to enable joint_state_publisher_gui'),
+        DeclareLaunchArgument(name='rvizconfig', default_value=default_rviz_config_path, description='Absolute path to rviz config file'),
+        joint_state_publisher_node,
+        robot_state_publisher_node,
+        gonshik,
+        rviz_node,
+        gz_sim,
+        gazu_bridge,
+        TimerAction(
+            period=0.0,
+            actions=[create]),
+        
+    ])
