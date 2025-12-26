@@ -72,7 +72,7 @@ def generate_launch_description():
     )
     gonshik = Node(
         package='gazebo_robot',
-        executable='lidar_movement.py'
+        executable='depth_camera_movement.py'
     )
 
     return LaunchDescription([
